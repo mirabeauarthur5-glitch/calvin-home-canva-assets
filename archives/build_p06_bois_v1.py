@@ -29,4 +29,4 @@ body=f'''
 <div class="c"><img src="{b64('r04_porte.jpg')}" alt=""><span class="lbl">PORTE BOIS VITRÉE</span></div>
 </div>
 <div class="items">{it}</div>'''
-open('/home/user/calvin-home/page07_menuiserie_bois.html','w').write(page('Page 7 · Menuiserie bois',body,'07'))
+open('/home/user/calvin-home/page08_menuiserie_bois.html','w').write(page('Page 8 · Menuiserie bois',body,'08'))

@@ -58,3 +58,7 @@
 - P9 « Garde-corps & rampes » : verre, inox, aluminium.
 - Logo tiers « XNLT » recadré ; mention « Visuels d'illustration » dans la bande noire.
 - La Menuiserie bois passe en page 10.
+
+## Page 10 — Menuiserie bois ✔ validée
+- Palette spécifique section bois (consigne client) : vert militaire (#4B5320), noir, blanc.
+- Photo buffet bois à droite pleine hauteur, encadré noir (Conception · Fabrication en atelier · Pose & finitions), bande verte avec 4 prestations.
