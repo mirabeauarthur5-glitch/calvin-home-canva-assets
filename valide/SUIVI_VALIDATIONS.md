@@ -1,0 +1,40 @@
+# CALVIN HOME — Suivi des validations
+
+| Page | Contenu | Statut | Date |
+|---|---|---|---|
+| 1 | Couverture (façade bois, biseaux "toit", logo officiel à la place du titre, sans photos ni coordonnées en bas) | VALIDÉE — ne plus modifier sans nouvelle demande | 03/12/2026 |
+| 2 | Présentation générale / Qui sommes-nous ? (canapé vert en haut, texte client mot pour mot, barre noire texte blanc en bas) | VALIDÉE — ne plus modifier sans nouvelle demande | 03/12/2026 |
+| 3 | Sommaire (10 rubriques du client) | En attente de validation | — |
+| 4 | Rubrique 02 — Construction et travaux de bâtiment | En attente de validation | — |
+| 5 | Rubrique 03 — Menuiserie aluminium | En attente de validation | — |
+| 6 | Rubrique 04 — Menuiserie bois | En attente de validation | — |
+
+## Décisions client enregistrées
+- Couverture : volonté du client de rester simple — aucune présentation des métiers ni coordonnées sur la couverture.
+- Logo réduit à 70 mm, placé à l'emplacement du titre "CALVIN HOME".
+- Direction artistique : modèle "Company Profile" adapté en beige / bois / bronze, motifs légers (biseaux en forme de toit).
+- La plaquette suit désormais le sommaire en 10 rubriques (message vocal du 03/12/2026).
+- Ordre actuel : 1 couverture, 2 présentation, 3 sommaire.
+- Dernière partie de la page 2 : grande barre noire, écritures en blanc.
+
+## Points en attente
+- Photos pour la rubrique 02 "Construction et travaux de bâtiment" et suivantes.
+- Organigramme : commerciaux à inclure ou non, nom du chef d'atelier garnissage, portraits.
+- Photos haute résolution (façade, canapé vert) pour l'impression.
+- Noms des modèles (Kambala, Orsay, Chamard, Ferzone) et correspondance avec les photos.
+
+## Page 3 — Sommaire : VALIDÉE (04/12/2026)
+- 10 rubriques du client, texte mot pour mot, une photo par métier.
+- Photos : 01 réunion d'équipe Lagos (Unsplash), 02 chantier, 03 porte-fenêtre alu, 04 menuisier en atelier (inscription « Mugg & B » coupée), 05 charpente du client, 06 finition au pistolet (logo NUBUS effacé), 07 canapé velours du client, 08 salon du client, 09 cuisine, 10 poignée de main Nairobi (Unsplash).
+- Bandeau en forme de toit en haut : noir avec liseré bronze (demande du client).
+- Page suivante : organigramme (page 4) ; les pages métiers se décalent d'un numéro.
+
+## Page 4 — Organigramme : VALIDÉE (04/12/2026)
+- 7 personnes, avec les portraits nettoyés envoyés par le client (dossier portraits/) :
+  - Gérant : Alvine Djembo.
+  - Assistante comptable et administrative : MBANGO Thiéfaine Reggiana.
+  - Commerciales : Reine Claude Eliézère Wouatinou et Bintoma-Ngonne Michelle-Syllia (incluses sur décision du client, dossier du 04/12).
+  - Chefs d'équipe : Malouenda Espoir (menuiserie), Ibouanga Ngoma Blaise (garnissage), Mwanza Sounda (finition).
+- Correspondance nom/photo vérifiée sur les captures WhatsApp fournies.
+- Version validée : ordre des postes (01 Direction, 02 Administration, 03 Commercial, 04 Production), portraits sur fond blanc cassé de studio, barre noire en bas avec « CALVIN HOME ».
+- Correction client : nom « Wouatinou » (et non Wouatimou).
