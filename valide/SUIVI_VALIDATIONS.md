@@ -38,3 +38,7 @@
 - Correspondance nom/photo vérifiée sur les captures WhatsApp fournies.
 - Version validée : ordre des postes (01 Direction, 02 Administration, 03 Commercial, 04 Production), portraits sur fond blanc cassé de studio, barre noire en bas avec « CALVIN HOME ».
 - Correction client : nom « Wouatinou » (et non Wouatimou).
+
+## Page 5 — Construction et travaux de bâtiment : VALIDÉE (04/12/2026)
+- Photo : façade de villa moderne (pierre, bois, baies vitrées) fournie par le client, mention « Visuel d'inspiration ».
+- Bande marron en bas (consigne vocale du client) avec les 3 activités et le bas de page en clair.
