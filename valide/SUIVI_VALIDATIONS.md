@@ -51,3 +51,10 @@
 ## Page 7 — Menuiserie aluminium ✔ validée
 - Palette spécifique section aluminium (consigne client) : noir, blanc, gris + petite touche orange (#E8742A).
 - Visuel pleine largeur (façade vitrée), bande noire 83 mm avec 4 prestations.
+
+## Pages 8 & 9 — Catalogue Aluminium ✔ validées
+- 35 photos reçues, 6 doublons retirés ; 26 retenues, réparties en 7 sous-catégories.
+- P8 « Ouvertures & façades » : baies coulissantes, fenêtres, façades & bardage, volets roulants & modules vitrés.
+- P9 « Garde-corps & rampes » : verre, inox, aluminium.
+- Logo tiers « XNLT » recadré ; mention « Visuels d'illustration » dans la bande noire.
+- La Menuiserie bois passe en page 10.
