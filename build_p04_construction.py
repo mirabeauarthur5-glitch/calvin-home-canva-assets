@@ -14,7 +14,7 @@ html,body{{background:#d9cfbf}}
 :root{{--bg:#EFE5D3;--cream:#F6EEE0;--wood:#6B4A2E;--anth:#2E2B28;--bronze:#A27B4C;--line:#C9B59A;--muted:#6f6254}}
 .page{{width:210mm;height:297mm;margin:0 auto;background:var(--bg);position:relative;overflow:hidden;font-family:'Jost',sans-serif;color:var(--anth)}}
 .photo{{position:absolute;left:0;top:0;width:132mm;height:214mm}}
-.photo img{{width:100%;height:100%;object-fit:cover;object-position:45% 50%;display:block;clip-path:polygon(0 0,100% 0,100% 82%,72% 100%,0 100%)}}
+.photo img{{width:100%;height:100%;object-fit:cover;object-position:62% 50%;display:block;clip-path:polygon(0 0,100% 0,100% 82%,72% 100%,0 100%)}}
 .photo .cap{{position:absolute;left:14mm;bottom:5mm;font-size:5.2pt;letter-spacing:.16em;color:var(--cream);background:rgba(46,43,40,.55);padding:1mm 2mm}}
 .accent{{position:absolute;left:132mm;top:150mm;width:6mm;height:56mm;background:var(--bronze);clip-path:polygon(0 0,100% 0,100% 100%,0 70%)}}
 .vbar{{position:absolute;top:0;right:14mm;width:1.2mm;height:22mm;background:var(--bronze)}}
@@ -37,7 +37,7 @@ h1 em{{color:var(--wood)}}
 .foot b{{font-weight:500;color:var(--wood)}}
 @media print{{html,body{{background:none}}}}
 </style></head><body><section class="page">
-<div class="photo"><img src="{b64('r02_construction.jpg')}" alt=""><span class="cap">VISUEL D’INSPIRATION</span></div>
+<div class="photo"><img src="{b64('r02_facade.jpg')}" alt=""><span class="cap">VISUEL D’INSPIRATION</span></div>
 <div class="vbar"></div>
 <div class="col"><div class="big">02</div><span class="tag">NOS DOMAINES D’ACTIVITÉ</span>
 <h1>Construction <em>et travaux de bâtiment</em></h1><div class="rule"></div>
