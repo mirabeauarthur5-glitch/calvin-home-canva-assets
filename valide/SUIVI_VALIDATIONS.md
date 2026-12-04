@@ -47,3 +47,7 @@
 - 7 photos du client en mosaïque, légendées par type d'ouvrage (aucun nom de projet inventé), étapes de chantier, bande marron en bas.
 - Mention « Visuels d'inspiration » conservée en attendant confirmation des réalisations authentiques.
 - Pages suivantes décalées : Menuiserie aluminium → page 7, Menuiserie bois → page 8.
+
+## Page 7 — Menuiserie aluminium ✔ validée
+- Palette spécifique section aluminium (consigne client) : noir, blanc, gris + petite touche orange (#E8742A).
+- Visuel pleine largeur (façade vitrée), bande noire 83 mm avec 4 prestations.
