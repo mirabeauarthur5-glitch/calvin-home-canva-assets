@@ -42,3 +42,8 @@
 ## Page 5 — Construction et travaux de bâtiment : VALIDÉE (04/12/2026)
 - Photo : façade de villa moderne (pierre, bois, baies vitrées) fournie par le client, mention « Visuel d'inspiration ».
 - Bande marron en bas (consigne vocale du client) avec les 3 activités et le bas de page en clair.
+
+## Page 6 — Catalogue Construction : VALIDÉE (04/12/2026)
+- 7 photos du client en mosaïque, légendées par type d'ouvrage (aucun nom de projet inventé), étapes de chantier, bande marron en bas.
+- Mention « Visuels d'inspiration » conservée en attendant confirmation des réalisations authentiques.
+- Pages suivantes décalées : Menuiserie aluminium → page 7, Menuiserie bois → page 8.
