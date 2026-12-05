@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruglech Construction · Showroom 3D</title>
+<meta name="description" content="Ruglech Construction : architecture, construction et rénovation au Congo. Découvrez en 3D comment votre maison prend forme, de la dalle à la remise des clés.">
+<meta name="theme-color" content="#0b4fae">
+<meta property="og:title" content="Ruglech Construction · Showroom 3D">
+<meta property="og:description" content="Architecture, construction et rénovation au Congo. Votre maison, bâtie sous vos yeux.">
+<meta property="og:image" content="img/villa-1.webp">
+<link rel="icon" href="img/logo-small.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  : chef de chantier fier de son travail, direct, chaleureux.
+   IDEA   : un plan d'architecte qui devient maison sous les yeux du visiteur.
+   PICTURE: la maison du logo en 3D, d'abord en traits bleus, puis bâtie étape par étape, puis allumée le soir.
+   COLOUR+TYPE: blanc, bleu roi Ruglech, gris ardoise du bâtiment, bande vert-jaune-rouge ; Archivo large et noir comme « CONSTRUCTION ».
+   LAYOUT : scène 3D collante plein écran, puis expertises, projets, chantier, méthode, contact WhatsApp. */
+:root{color-scheme:light;--bg:#fff;--soft:#f2f4f7;--ink:#0e1218;--mut:#4a5566;--blue:#0b4fae;--blue2:#083b84;--slate:#2b323c;--wood:#c8692a;--g:#1fae3a;--y:#f5d10b;--r:#e01b22;--rad:14px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;font-variation-settings:"wdth" 100;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3{font-weight:900;font-variation-settings:"wdth" 118;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,50px)}
+h3{font-size:21px;font-variation-settings:"wdth" 110}
+p{margin:0}
+.band{padding:clamp(56px,8vw,110px) max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mut);max-width:60ch;margin-top:16px}
+.flag{display:flex;height:9px;width:180px;transform:skewX(-35deg);margin:0 0 22px 6px}
+.flag i{flex:1}.flag i:nth-child(1){background:var(--g)}.flag i:nth-child(2){background:var(--y)}.flag i:nth-child(3){background:var(--r)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.btn.wa{background:var(--blue);color:#fff}.btn.wa:hover{background:var(--blue2)}
+.btn.ghost{border-color:currentColor}
+.btn svg{width:20px;height:20px;flex:none}
+/* nav */
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(4vw,14px);background:#ffffffe8;backdrop-filter:blur(10px);border-bottom:1px solid #0001}
+.top img{height:44px;width:auto}
+.top nav{display:flex;gap:26px;font-weight:700;font-size:15px}
+.top nav a{text-decoration:none}.top nav a:hover{color:var(--blue)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:900px){.top nav{display:none}}
+@media(max-width:480px){.top .btn span{display:none}.top .btn{padding:0 12px}}
+/* showroom */
+#showroom{position:relative;height:720vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#eef2f7}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.hero{position:absolute;left:max(5vw,18px);top:clamp(96px,16vh,170px);max-width:560px;z-index:2;pointer-events:none}
+.hero h1{font-size:clamp(38px,5.8vw,74px);color:var(--ink)}
+.hero h1 b{color:var(--blue);font-weight:900}
+.hero p{font-size:18px;color:var(--mut);margin-top:18px;max-width:44ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;pointer-events:auto}
+.note{position:absolute;right:max(4vw,14px);bottom:18px;z-index:2;font-size:13px;color:var(--mut);background:#ffffffc0;padding:4px 10px;border-radius:99px;transition:color .4s,background .4s}
+.steps{position:absolute;left:max(5vw,18px);bottom:clamp(28px,9vh,90px);z-index:2;width:min(420px,calc(100% - 36px))}
+.step{position:absolute;bottom:0;left:0;right:0;background:#fff;border-radius:var(--rad);padding:22px 24px;box-shadow:0 20px 50px #0b1e4022;opacity:0;transform:translateY(24px);transition:opacity .45s,transform .45s;pointer-events:none}
+.step.on{opacity:1;transform:none;pointer-events:auto}
+.step small{display:block;font-weight:800;color:var(--blue);font-size:14px;margin-bottom:6px}
+.step p{color:var(--mut);margin-top:8px}
+.bar{position:absolute;left:max(5vw,18px);right:max(5vw,18px);top:78px;height:4px;background:#0b4fae22;border-radius:9px;z-index:2;opacity:0;transition:opacity .4s}
+.bar i{display:block;height:100%;width:0;background:var(--blue);border-radius:9px}
+.hot{position:absolute;z-index:3;transform:translate(-50%,-50%);opacity:0;pointer-events:none;transition:opacity .4s}
+.hot.on{opacity:1;pointer-events:auto}
+.hot button{width:44px;height:44px;border-radius:50%;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;padding:0}
+.hot button::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--y);box-shadow:0 0 0 6px #f5d10b55;animation:pulse 1.8s infinite}
+.hot div{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);width:220px;background:#fff;color:var(--ink);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45;box-shadow:0 14px 40px #0006;display:none}
+.hot div b{display:block;font-size:15px}
+.hot.open div{display:block}
+@keyframes pulse{50%{box-shadow:0 0 0 12px #f5d10b00}}
+.night .note{color:#cfd8e6;background:#0b1530b0}
+.hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:2;font-size:14px;font-weight:700;color:var(--blue);display:flex;flex-direction:column;align-items:center;gap:6px;transition:opacity .4s}
+.hint::after{content:"";width:2px;height:34px;background:linear-gradient(var(--blue),transparent);animation:drip 1.6s infinite}
+@keyframes drip{from{transform:scaleY(0);transform-origin:top}to{transform:scaleY(1);transform-origin:top}}
+@media(max-width:700px){
+ .hero{top:88px;right:18px}
+ .hero p{font-size:16px}
+ .steps{bottom:86px}
+ .step{padding:16px 18px}.step p{font-size:15px}
+ .note{display:none}
+ .hint{display:none}
+}
+/* expertises */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px}
+.card{background:var(--soft);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card .in{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card p{color:var(--mut)}
+.card a.more{margin-top:auto;font-weight:800;color:var(--blue);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.card a.more:hover{text-decoration:underline}
+@media(max-width:860px){.grid3{grid-template-columns:minmax(0,1fr)}}
+/* projets */
+.proj{background:var(--ink);color:#fff}
+.proj .lead{color:#b9c3d2}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;margin-top:40px}
+.pgrid figure{margin:0;position:relative;border-radius:var(--rad);overflow:hidden;background:#222}
+.pgrid img{width:100%;height:100%;object-fit:cover}
+.pgrid figure:first-child{grid-row:span 2;min-height:420px}
+.pgrid figcaption{position:absolute;left:14px;bottom:14px;background:#0e1218cc;padding:6px 12px;border-radius:99px;font-size:14px}
+@media(max-width:760px){.pgrid{grid-template-columns:minmax(0,1fr)}.pgrid figure:first-child{min-height:0}}
+/* chantier */
+.rowhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-size:20px;cursor:pointer;font-family:inherit}
+.arrows button:hover{background:var(--ink);color:#fff}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:12px;scrollbar-width:thin}
+.rail figure{flex:0 0 clamp(240px,28vw,330px);margin:0;scroll-snap-align:start}
+.rail img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:var(--rad)}
+.rail figcaption{font-weight:700;margin-top:10px}
+/* méthode */
+.meth{background:var(--soft)}
+.ol{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.ol li{background:#fff;border-radius:var(--rad);padding:24px 22px;counter-increment:s;position:relative}
+.ol li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-weight:900;margin-bottom:16px}
+.ol p{color:var(--mut);margin-top:8px}
+@media(max-width:900px){.ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ol{grid-template-columns:minmax(0,1fr)}}
+/* contact */
+.contact{background:var(--blue);color:#fff}
+.contact .lead{color:#d7e3f6}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+.cbox{background:#fff;color:var(--ink);border-radius:var(--rad);padding:26px}
+.cbox .btn{width:100%;justify-content:center}
+.cbox dl{margin:20px 0 0;display:grid;gap:12px}
+.cbox dt{font-size:14px;color:var(--mut)}.cbox dd{margin:0;font-weight:800;font-size:18px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips a{background:#ffffff1f;border:1px solid #ffffff55;color:#fff;text-decoration:none;padding:10px 16px;border-radius:99px;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.chips a:hover{background:#fff;color:var(--blue)}
+@media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:#aeb8c8;padding:34px max(5vw,18px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer img{height:42px;background:#fff;border-radius:8px;padding:4px 8px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:none;place-items:center;box-shadow:0 10px 30px #0004}
+.fab svg{width:30px;height:30px;fill:#fff}
+@media(max-width:900px){.fab{display:grid}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="#showroom" aria-label="Ruglech Construction, accueil"><img src="img/logo.webp" alt="Ruglech Construction" width="132" height="44"></a>
+  <nav aria-label="Menu principal">
+    <a href="#showroom">Showroom 3D</a><a href="#expertises">Expertises</a><a href="#projets">Projets</a><a href="#chantier">Chantier</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn wa js-wa" data-msg="je souhaite discuter d'un projet." href="#contact"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg><span>WhatsApp</span></a>
+</header>
+
+<main>
+<section id="showroom" aria-label="Showroom 3D : la maison se construit au fil du défilement">
+  <div class="stage" id="stage">
+    <canvas id="c" aria-hidden="true"></canvas>
+    <div class="bar" id="bar"><i></i></div>
+    <div class="hero" id="hero">
+      <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h1>Votre maison, <b>bâtie sous vos yeux.</b></h1>
+      <p>Architecture, construction et rénovation au Congo. Faites défiler : du plan à la remise des clés, la maison prend forme étape par étape.</p>
+      <div class="cta">
+        <a class="btn wa js-wa" data-msg="je souhaite construire, pouvez-vous m'aider ?" href="#contact">Parler de mon projet</a>
+        <a class="btn ghost" href="#etapes">Voir les étapes</a>
+      </div>
+    </div>
+    <div class="hint" id="hint">Défilez pour construire</div>
+    <div class="steps" id="etapes">
+      <article class="step"><small>Étape 1 sur 6</small><h3>Le plan et les fondations</h3><p>Tout commence par l'étude du terrain et une dalle solide. Les traits bleus, ce sont les plans : on construit exactement ce qui a été dessiné avec vous.</p></article>
+      <article class="step"><small>Étape 2 sur 6</small><h3>La structure</h3><p>Poteaux et dalle d'étage en béton armé. C'est le squelette de la maison, contrôlé à chaque coulage.</p></article>
+      <article class="step"><small>Étape 3 sur 6</small><h3>Les murs</h3><p>Maçonnerie, cloisons et façades montent niveau par niveau, avec un suivi de chantier régulier.</p></article>
+      <article class="step"><small>Étape 4 sur 6</small><h3>Toiture et baies vitrées</h3><p>Le toit en porte-à-faux protège du soleil et de la pluie ; les grandes baies font entrer la lumière.</p></article>
+      <article class="step"><small>Étape 5 sur 6</small><h3>Finitions et extérieurs</h3><p>Bardage bois, mur végétal, jardin : les détails qui donnent du caractère à votre maison.</p></article>
+      <article class="step"><small>Étape 6 sur 6</small><h3>Le soir venu, la maison vit</h3><p>Touchez les points jaunes pour découvrir les choix d'architecture. Faites glisser pour tourner autour.</p></article>
+    </div>
+    <div class="hot" data-p="roof"><button aria-label="Toiture en porte-à-faux"></button><div><b>Toiture en porte-à-faux</b>Elle déborde largement pour garder les baies à l'ombre et à l'abri de la pluie.</div></div>
+    <div class="hot" data-p="wood"><button aria-label="Bardage bois"></button><div><b>Bardage bois</b>Une touche chaude qui casse le béton et signe la façade.</div></div>
+    <div class="hot" data-p="glass"><button aria-label="Baies vitrées"></button><div><b>Grandes baies vitrées</b>La lumière naturelle entre toute la journée, la vue sur le jardin aussi.</div></div>
+    <div class="hot" data-p="green"><button aria-label="Mur végétal"></button><div><b>Mur végétal</b>Fraîcheur, intimité et un accueil vert dès l'entrée.</div></div>
+    <div class="note">Maison modèle en 3D, inspirée du logo Ruglech</div>
+  </div>
+</section>
+
+<section class="band" id="expertises">
+  <div class="wrap">
+    <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+    <h2>Trois métiers, un seul interlocuteur</h2>
+    <p class="lead">De la première esquisse aux dernières finitions, Ruglech Construction suit votre projet sur le terrain, avec exigence et transparence.</p>
+    <div class="grid3">
+      <article class="card rv"><img src="img/villa-2.webp" alt="Perspective 3D d'une villa contemporaine" loading="lazy"><div class="in"><h3>Architecture et conception</h3><p>Plans, perspectives 3D et choix des matériaux : vous voyez votre maison avant le premier coup de pelle.</p><a class="more js-wa" data-msg="je voudrais des plans pour mon projet." href="#contact">Demander des plans →</a></div></article>
+      <article class="card rv"><img src="img/maconnerie.webp" alt="Ouvriers Ruglech montant un mur en parpaings" loading="lazy"><div class="in"><h3>Construction et gros œuvre</h3><p>Fondations, structure, maçonnerie, charpente : un chantier organisé, suivi à chaque étape.</p><a class="more js-wa" data-msg="je voudrais un devis pour une construction." href="#contact">Demander un devis →</a></div></article>
+      <article class="card rv"><img src="img/renovation.webp" alt="Peintre Ruglech en finition intérieure" loading="lazy"><div class="in"><h3>Rénovation et aménagement</h3><p>Redonner vie à l'existant, réaménager, finir proprement : vos espaces gagnent en valeur.</p><a class="more js-wa" data-msg="je voudrais rénover un espace." href="#contact">Parler rénovation →</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band proj" id="projets">
+  <div class="wrap">
+    <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+    <h2>Des projets pensés en 3D</h2>
+    <p class="lead">Avant de construire, Ruglech vous présente votre projet en perspective : façade, jardin, éclairage. Vous validez, puis on bâtit.</p>
+    <div class="pgrid">
+      <figure class="rv"><img src="img/villa-1.webp" alt="Perspective 3D d'une villa à étage avec jardin" loading="lazy"><figcaption>Villa à étage · perspective 3D</figcaption></figure>
+      <figure class="rv"><img src="img/facade.webp" alt="Perspective 3D d'une façade d'immeuble avec clôture décorative" loading="lazy"><figcaption>Façade et clôture · perspective 3D</figcaption></figure>
+      <figure class="rv"><img src="img/villa-2.webp" alt="Perspective 3D d'une villa vue du jardin" loading="lazy"><figcaption>Vue jardin · perspective 3D</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="chantier">
+  <div class="wrap">
+    <div class="rowhead">
+      <div><div class="flag" aria-hidden="true"><i></i><i></i><i></i></div><h2>Sur le chantier</h2><p class="lead">Les équipes Ruglech au travail : le terrain, c'est là que tout se joue.</p></div>
+      <div class="arrows"><button id="prev" aria-label="Photo précédente">←</button><button id="next" aria-label="Photo suivante">→</button></div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Photos de chantier">
+      <figure><img src="img/equipe-dalle.webp" alt="Équipe Ruglech sur un ferraillage de dalle" loading="lazy"><figcaption>Contrôle avant coulage</figcaption></figure>
+      <figure><img src="img/maconnerie.webp" alt="Montage d'un mur en parpaings" loading="lazy"><figcaption>Maçonnerie</figcaption></figure>
+      <figure><img src="img/charpente.webp" alt="Charpente en bois vue de dessous" loading="lazy"><figcaption>Charpente bois</figcaption></figure>
+      <figure><img src="img/equipe-toit.webp" alt="Équipe Ruglech en hauteur sur un chantier" loading="lazy"><figcaption>Travaux en hauteur</figcaption></figure>
+      <figure><img src="img/cloture.webp" alt="Mur de clôture en cours de construction" loading="lazy"><figcaption>Mur de clôture</figcaption></figure>
+      <figure><img src="img/renovation.webp" alt="Finitions intérieures en peinture" loading="lazy"><figcaption>Finitions intérieures</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band meth" id="methode">
+  <div class="wrap">
+    <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+    <h2>Comment on travaille ensemble</h2>
+    <ol class="ol">
+      <li class="rv"><h3>On vous écoute</h3><p>Un message WhatsApp suffit. On parle de votre terrain, de vos envies et de votre budget.</p></li>
+      <li class="rv"><h3>Plans et devis</h3><p>Plans, perspective 3D et devis détaillé, pour décider en connaissance de cause.</p></li>
+      <li class="rv"><h3>Chantier suivi</h3><p>Des équipes sur le terrain et des nouvelles régulières, photos à l'appui.</p></li>
+      <li class="rv"><h3>Remise des clés</h3><p>On vérifie tout ensemble, puis vous emménagez.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h2>Votre prochain projet commence ici</h2>
+      <p class="lead">Construction, rénovation, aménagement : écrivez-nous sur WhatsApp, on vous répond pour en parler.</p>
+      <div class="chips">
+        <a class="js-wa" data-msg="je veux construire une maison." href="#contact">Construire une maison</a>
+        <a class="js-wa" data-msg="je veux rénover." href="#contact">Rénover</a>
+        <a class="js-wa" data-msg="je veux des plans et une 3D." href="#contact">Plans et 3D</a>
+        <a class="js-wa" data-msg="je veux un mur de clôture." href="#contact">Mur de clôture</a>
+      </div>
+    </div>
+    <div class="cbox">
+      <a class="btn wa js-wa" data-msg="je souhaite discuter d'un projet." href="#contact">Écrire sur WhatsApp</a>
+      <dl>
+        <div><dt>WhatsApp et téléphone</dt><dd>+242 06 876 62 62</dd></div>
+        <div><dt>Zone d'intervention</dt><dd>Brazzaville, Congo</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.webp" alt="Ruglech Construction">
+    <span>Architecture · Construction · Rénovation</span>
+    <span>© <span id="yr">2026</span> Ruglech Construction</span>
+  </div>
+</footer>
+<a class="fab js-wa" data-msg="je souhaite discuter d'un projet." href="#contact" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg></a>
+
+<script>
+{ // Liens WhatsApp (fonctionne même sans 3D)
+  const N='24206876262';
+  for(const a of document.querySelectorAll('.js-wa')){
+    a.href='https://wa.me/'+N+'?text='+encodeURIComponent('Bonjour Ruglech Construction, '+a.dataset.msg);
+    a.target='_blank';a.rel='noopener';
+  }
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const rail=document.getElementById('rail');
+  const go=d=>rail.scrollBy({left:d*rail.querySelector('figure').offsetWidth*1.05,behavior:'smooth'});
+  document.getElementById('prev').onclick=()=>go(-1);
+  document.getElementById('next').onclick=()=>go(1);
+  rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+}
+</script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script>
+<script type="module" src="js/showroom.js"></script>
+</body>
+</html>
