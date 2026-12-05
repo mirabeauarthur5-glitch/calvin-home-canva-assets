@@ -62,3 +62,10 @@
 ## Page 10 — Menuiserie bois ✔ validée
 - Palette spécifique section bois (consigne client) : vert militaire (#4B5320), noir, blanc.
 - Photo buffet bois à droite pleine hauteur, encadré noir (Conception · Fabrication en atelier · Pose & finitions), bande verte avec 4 prestations.
+
+## Pages 11 à 14 — Catalogue Menuiserie bois ✔ validées
+- 2 envois (65 + 26 photos) + 2 cuisines ; doublons et visuels à personnages sous licence (Hello Kitty, Reine des neiges) écartés ; logos tiers (FOREVER) retirés.
+- Consigne client : **les produits doivent se voir en entier** → mise en page en rangées justifiées, chaque photo garde ses proportions (aucun recadrage), légendes sous les photos.
+- P11 Portes & cuisines · P12 Chambres à coucher · P13 Dressings & rangements · P14 Séjour & mobilier (13 sous-catégories).
+- Palette section bois : vert militaire, noir, blanc. La Charpente commence en page 15.
+- Question ouverte : la porte « pose sur chantier » et la cuisine en L sont-elles des réalisations CALVIN HOME ?
