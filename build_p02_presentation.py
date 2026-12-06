@@ -3,7 +3,7 @@ A=pathlib.Path('assets')
 def b64(n,mime='image/jpeg'): return f"data:{mime};base64,"+base64.b64encode((A/n).read_bytes()).decode()
 fonts=pathlib.Path('fonts/fonts.css').read_text()
 f=' '  # espace fine insécable
-dom=["La construction et les travaux de bâtiment","La menuiserie aluminium","La menuiserie bois","La charpente et la couverture","L’ébénisterie et la fabrication de mobilier","Le garnissage et la tapisserie","L’aménagement et la décoration intérieure"]
+dom=["La construction et les travaux de bâtiment","La menuiserie aluminium","La menuiserie bois","La charpente et la couverture","L’ébénisterie et la fabrication de mobilier","Le garnissage et la tapisserie","La sellerie nautique","L’aménagement et la décoration intérieure"]
 dom_html="".join(f"<li>{d}{f};</li>" if i<len(dom)-1 else f"<li>{d}.</li>" for i,d in enumerate(dom))
 vals=[("Qualité","apporter un soin particulier à chaque réalisation."),("Professionnalisme","travailler avec rigueur, méthode et responsabilité."),("Innovation","proposer des solutions modernes et adaptées aux nouvelles tendances."),("Engagement","respecter nos engagements envers nos clients et partenaires."),("Satisfaction client","placer les attentes du client au centre de nos préoccupations.")]
 vals_html="".join(f'<div class="v"><span class="vn">{i+1:02d}</span><h5>{n}</h5><p>{d[0].upper()+d[1:]}</p></div>' for i,(n,d) in enumerate(vals))
@@ -34,7 +34,7 @@ p,li{{font-size:7.5pt;line-height:1.5;font-weight:300}}
 .intro p:first-child{{font-weight:400}}
 .dom{{background:var(--cream);padding:4mm 4.6mm 4.4mm;clip-path:polygon(0 0,100% 0,100% 88%,92% 100%,0 100%)}}
 .dom ul{{list-style:none;margin-bottom:2mm}}
-.dom li{{padding-left:4mm;position:relative;line-height:1.45}}
+.dom li{{padding-left:4mm;position:relative;line-height:1.3}}
 .dom li:before{{content:"—";position:absolute;left:0;top:0;color:var(--bronze);font-weight:500;font-size:6pt;line-height:inherit}}
 .rowB{{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;border-top:.3mm solid var(--line);padding-top:4mm}}
 .rowB h4{{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:14pt;color:var(--anth);margin-bottom:1.6mm}}

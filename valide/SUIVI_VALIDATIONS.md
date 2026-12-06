@@ -108,3 +108,10 @@
 - Produits découpés des planches envoyées (titres, numéros et mention de prix retirés). Photo avec logo SpaceUnited et doublon écartés.
 - Photos trouvées sur le web : à remplacer par les réalisations du client avant impression.
 - Prochaine rubrique : 08 Aménagement et décoration intérieure (p28).
+
+## Pages 2 et 3 — Présentation et Sommaire mis à jour ✔ validés (06/12/2026)
+- Demande du client : la sellerie nautique devient une rubrique à part entière.
+- Nouveau sommaire en 11 rubriques : 08 Sellerie nautique (coussins et sellerie de bateau, bâches et tauds de soleil, housses de protection sur mesure, réfection de sièges et banquettes nautiques), 09 Aménagement et décoration intérieure, 10 Réalisations et références, 11 Engagements et coordonnées.
+- Vignette 08 : bateau bâché sur remorque (photo envoyée par le client).
+- Page 2 : « La sellerie nautique » ajoutée aux domaines d'expertise.
+- Prochaine page : ouverture 08 Sellerie nautique (p28).
