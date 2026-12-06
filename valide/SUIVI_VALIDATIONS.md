@@ -84,4 +84,10 @@
 - P18 Charpentes & chantiers (06 Charpentes 4 pans · 07 Montage sur chantier · 08 Chantiers de couverture).
 - Même gabarit que la page 15 (moutarde, noir, crème, petit logo), photos entières en rangées justifiées, mention « Visuels d'illustration ».
 - Photos trouvées sur Internet (non libres de droits, basse résolution) : photos avec filigrane écartées. À remplacer par les photos du client ou des photos libres de droits HD avant diffusion ou impression.
-- Prochaine page : rubrique 06 Ébénisterie et fabrication de mobilier (p19).
+
+## Page 19 — Ébénisterie et fabrication de mobilier ✔ validée (06/12/2026)
+- Consigne client : « couleur du bois », comme un chêne clair (modèle envoyé). Un premier essai brun noyer et cognac a été refusé.
+- Bande du bas en texture chêne clair créée pour la plaquette (libre de droits, assets/texture_chene_clair.jpg), accent chêne doré #9C7040, brun #3A2A1C, fond crème #FBF6EE.
+- Photo : ébéniste de la photothèque, recadrée pour retirer l'inscription « Mugg & B… ». Petit logo en haut à gauche.
+- Encadré (Dessin & choix du bois · Fabrication en atelier · Finitions & livraison), 3 prestations : meubles sur mesure, assises et salons, finitions et vernis.
+- À demander au client : photos de son atelier et de ses meubles finis.
