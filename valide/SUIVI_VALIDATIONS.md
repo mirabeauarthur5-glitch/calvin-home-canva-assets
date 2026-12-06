@@ -91,3 +91,11 @@
 - Photo : ébéniste de la photothèque, recadrée pour retirer l'inscription « Mugg & B… ». Petit logo en haut à gauche.
 - Encadré (Dessin & choix du bois · Fabrication en atelier · Finitions & livraison), 3 prestations : meubles sur mesure, assises et salons, finitions et vernis.
 - À demander au client : photos de son atelier et de ses meubles finis.
+
+## Pages 20 et 21 — Catalogue Ébénisterie et mobilier ✔ validées (06/12/2026)
+- Même palette bois que la page 19 (bande chêne clair en bas, brun #3A2A1C, accent #9C7040).
+- P20 Tables & rangements (01 Tables & bureaux · 02 Armoires & penderies).
+- P21 Buffets & savoir-faire (03 Buffets & enfilades · 04 Notre atelier).
+- 15 photos reçues, 3 doublons écartés, petit logo coupé sur la photo du ponçage. Meubles visibles en entier.
+- Photos surtout trouvées sur le web : à remplacer par les réalisations du client avant impression. Question ouverte : la table aux chaises cannées est-elle une réalisation CALVIN HOME ?
+- Prochaine rubrique : 07 Garnissage et tapisserie (p22).
