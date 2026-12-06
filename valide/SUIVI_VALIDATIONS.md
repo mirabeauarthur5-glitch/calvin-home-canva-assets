@@ -122,3 +122,10 @@
 - Activités dites par le client (message vocal) : réparation de chaises et de sièges, fabrication de rideaux, bâches de protection, lits superposés, surtout de la réparation et de la fabrication.
 - Page 28 et ligne 08 du sommaire réécrites avec ces 4 activités.
 - Prochaine page : catalogue Sellerie nautique ou rubrique 09 Aménagement et décoration intérieure.
+
+## Pages 29-30 · Catalogue Sellerie nautique — VALIDÉES le 06/12/2026
+- p29 « Sièges & banquettes » (banquettes regarnies, sièges sur mesure) ; p30 « Intérieurs & bâches » (intérieurs complets, bâches de protection & biminis).
+- Couleurs de la p28 : en-tête bleu nuit + vague bleu ciel, fond blanc. Produits visibles en entier.
+- 16 photos web envoyées par le client (assets cat08_01..17, sans 05) : immatriculations, noms de bateaux et logos floutés. À remplacer par ses vraies photos avant impression. Pas encore de photos rideaux ni lits superposés.
+- PDF : valide/Sellerie_nautique_pages29-30.pdf. Script : build_catalogue_nautique.py.
+- Prochaine rubrique : 09 Aménagement et décoration intérieure.
