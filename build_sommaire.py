@@ -8,7 +8,7 @@ S=[("Présentation générale de l’entreprise",["Historique et évolution de C
 ("Charpente et couverture",["Conception et réalisation de charpentes","Travaux de toiture et couverture","Construction de paillotes et structures en bois"]),
 ("Ébénisterie et fabrication de mobilier",["Conception et fabrication de meubles","Mobilier résidentiel et professionnel","Tables, bureaux, commodes et bibliothèques","Restauration et finition de mobilier"]),
 ("Garnissage et tapisserie",["Fabrication et réfection de fauteuils et canapés","Garnissage de lits et têtes de lit","Réfection de chaises et banquettes","Confection de coussins, housses et rideaux","Rénovation de mobilier rembourré"]),
-("Sellerie nautique",["Coussins et sellerie de bateau","Bâches et tauds de soleil","Housses de protection sur mesure","Réfection de sièges et banquettes nautiques"]),
+("Sellerie nautique",["Réparation de sièges et de chaises","Fabrication de rideaux","Bâches de protection sur mesure","Fabrication de lits superposés"]),
 ("Aménagement et décoration intérieure",["Aménagement d’espaces résidentiels et professionnels","Aménagement de bureaux et locaux commerciaux","Décoration et personnalisation des espaces","Optimisation et valorisation des espaces intérieurs"]),
 ("Nos réalisations et références",["Projets résidentiels","Projets commerciaux et professionnels","Réalisations sur mesure","Présentation de nos principaux ouvrages"]),
 ("Nos engagements et nos coordonnées",["Qualité des prestations","Respect des engagements et des délais","Accompagnement et satisfaction client","Coordonnées et implantations de l’entreprise"])]

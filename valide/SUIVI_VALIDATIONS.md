@@ -115,3 +115,10 @@
 - Vignette 08 : bateau bâché sur remorque (photo envoyée par le client).
 - Page 2 : « La sellerie nautique » ajoutée aux domaines d'expertise.
 - Prochaine page : ouverture 08 Sellerie nautique (p28).
+
+## Page 28 — Sellerie nautique ✔ validée, et sommaire ajusté (06/12/2026)
+- Couleurs du client : bleu ciel #8FCBEA, bleu nuit #0E2240, blanc.
+- Photo en haut de page : bateau bâché au chantier naval (1000 px), vague bleu ciel et blanche vers le fond bleu nuit.
+- Activités dites par le client (message vocal) : réparation de chaises et de sièges, fabrication de rideaux, bâches de protection, lits superposés, surtout de la réparation et de la fabrication.
+- Page 28 et ligne 08 du sommaire réécrites avec ces 4 activités.
+- Prochaine page : catalogue Sellerie nautique ou rubrique 09 Aménagement et décoration intérieure.
