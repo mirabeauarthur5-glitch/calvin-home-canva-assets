@@ -69,3 +69,10 @@
 - P11 Portes & cuisines · P12 Chambres à coucher · P13 Dressings & rangements · P14 Séjour & mobilier (13 sous-catégories).
 - Palette section bois : vert militaire, noir, blanc. La Charpente commence en page 15.
 - Question ouverte : la porte « pose sur chantier » et la cuisine en L sont-elles des réalisations CALVIN HOME ?
+
+## Page 15 — Charpente et couverture ✔ validée (06/12/2026)
+- Palette spécifique section charpente (consigne client) : jaune moutarde (#D29B1E), noir, crème.
+- Photo du client (maison à étage, charpente bois à pans) à droite ; petit logo en haut à gauche (demande client).
+- Encadré noir (Étude & plans · Taille & montage · Couverture & finitions), bande moutarde avec 3 prestations : charpentes, toiture et couverture, paillotes et structures bois.
+- Photo reçue en basse résolution (474 px) : demander l'original pour l'impression.
+- Prochaine page : rubrique 06 Ébénisterie et fabrication de mobilier.

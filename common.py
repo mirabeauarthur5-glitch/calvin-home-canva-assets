@@ -1,7 +1,8 @@
 import pathlib,base64
-A=pathlib.Path('/home/user/calvin-home/assets')
+ROOT=pathlib.Path(__file__).resolve().parent
+A=ROOT/'assets'
 def b64(n,mime='image/jpeg'): return f"data:{mime};base64,"+base64.b64encode((A/n).read_bytes()).decode()
-FONTS=pathlib.Path('/home/user/calvin-home/fonts/fonts.css').read_text()
+FONTS=(ROOT/'fonts'/'fonts.css').read_text()
 F=' '
 CSS=FONTS+'''
 @page{size:A4;margin:0}
