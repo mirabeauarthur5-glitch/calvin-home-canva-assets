@@ -76,3 +76,12 @@
 - Encadré noir (Étude & plans · Taille & montage · Couverture & finitions), bande moutarde avec 3 prestations : charpentes, toiture et couverture, paillotes et structures bois.
 - Photo reçue en basse résolution (474 px) : demander l'original pour l'impression.
 - Prochaine page : rubrique 06 Ébénisterie et fabrication de mobilier.
+
+## Pages 16 à 18 — Catalogue Charpente et couverture ✔ validées (06/12/2026)
+- Consigne : le catalogue Charpente tient en 3 pages maximum, photos d'aspect africain.
+- P16 Charpente & toiture (01 Charpentes en bois · 02 Toiture & couverture · 03 Paillotes & structures bois).
+- P17 Toiture & couverture (04 Pose de couverture sur charpente · 05 Toitures terminées).
+- P18 Charpentes & chantiers (06 Charpentes 4 pans · 07 Montage sur chantier · 08 Chantiers de couverture).
+- Même gabarit que la page 15 (moutarde, noir, crème, petit logo), photos entières en rangées justifiées, mention « Visuels d'illustration ».
+- Photos trouvées sur Internet (non libres de droits, basse résolution) : photos avec filigrane écartées. À remplacer par les photos du client ou des photos libres de droits HD avant diffusion ou impression.
+- Prochaine page : rubrique 06 Ébénisterie et fabrication de mobilier (p19).
