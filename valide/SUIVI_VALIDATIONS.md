@@ -99,3 +99,12 @@
 - 15 photos reçues, 3 doublons écartés, petit logo coupé sur la photo du ponçage. Meubles visibles en entier.
 - Photos surtout trouvées sur le web : à remplacer par les réalisations du client avant impression. Question ouverte : la table aux chaises cannées est-elle une réalisation CALVIN HOME ?
 - Prochaine rubrique : 07 Garnissage et tapisserie (p22).
+
+## Pages 22 à 27 — Garnissage et tapisserie ✔ validées (06/12/2026)
+- Couleurs du client (référence catalogue brun et blanc) : chocolat #3F3630, noir #161412, taupe #8A7C70, blanc cassé #F4F2EF, fond crème #ECE6DE.
+- P22 ouverture en pleine page (consigne client) : photo du canapé en velours côtelé bleu, titre et 3 prestations posés sur la photo.
+- P23 Canapés intemporels et P24 Formes & caractère : style éditorial (réf. « Timeless sofas »), 2 colonnes décalées sur fond crème, nom, ligne de description et pastilles de coloris.
+- P25 Fauteuils & couleurs, P26 Assises & banquettes, P27 Lits & textiles : fiches produit en cartes blanches (réf. « sofa chair edition »), sans prix.
+- Produits découpés des planches envoyées (titres, numéros et mention de prix retirés). Photo avec logo SpaceUnited et doublon écartés.
+- Photos trouvées sur le web : à remplacer par les réalisations du client avant impression.
+- Prochaine rubrique : 08 Aménagement et décoration intérieure (p28).
