@@ -136,3 +136,10 @@
 - Photo nette (pas de voile blanc, demande du client), texte sur fond gris clair en dessous, « 09 » turquoise à droite du titre.
 - 4 activités = lignes 09 du sommaire. Script : build_p31_amenagement.py.
 - Prochaine : catalogue Aménagement (p32+).
+
+## Pages 32-37 · Catalogue Aménagement et décoration — VALIDÉES le 09/12/2026
+- Ordre voulu par le client : pergolas (p32), maisons (p33 salons, p34 séjours, p35 décoration & art de vivre, p36 salons afro-contemporains), bureaux (p37).
+- Couleurs de la p31 : en-tête gris foncé + vague turquoise, fond gris clair. Photos entières. p32 en mosaïque (1 grande + 2) avec 3 points forts.
+- Photos web (souvent générées par IA) : am09_XX, dc09_XX + 4 du zip (cat09_01, 03, 09, 11). Écartées : « AI Remodel » (filigrane), 3 chambres signées d'un studio. Noms de marques sur des livres floutés (dc09_10). À remplacer par ses vraies réalisations avant impression.
+- PDF : valide/Amenagement_pages32-37.pdf. Script : build_catalogue_amenagement.py.
+- Prochaine rubrique : 10 Réalisations et références (p38).
