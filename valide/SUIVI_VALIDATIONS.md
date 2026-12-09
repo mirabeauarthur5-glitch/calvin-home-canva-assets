@@ -129,3 +129,10 @@
 - 16 photos web envoyées par le client (assets cat08_01..17, sans 05) : immatriculations, noms de bateaux et logos floutés. À remplacer par ses vraies photos avant impression. Pas encore de photos rideaux ni lits superposés.
 - PDF : valide/Sellerie_nautique_pages29-30.pdf. Script : build_catalogue_nautique.py.
 - Prochaine rubrique : 09 Aménagement et décoration intérieure.
+
+## Page 31 · Ouverture Aménagement et décoration — VALIDÉE le 09/12/2026
+- Pleine page, photo de couverture envoyée par le client : pergola bois en terrasse (assets/r09_pergola.jpg).
+- Couleurs du client : gris clair #E9EDEF, bleu turquoise #1AA6B0, blanc (texte gris foncé #33414A).
+- Photo nette (pas de voile blanc, demande du client), texte sur fond gris clair en dessous, « 09 » turquoise à droite du titre.
+- 4 activités = lignes 09 du sommaire. Script : build_p31_amenagement.py.
+- Prochaine : catalogue Aménagement (p32+).
