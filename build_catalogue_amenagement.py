@@ -83,6 +83,11 @@ build('35','page35_catalogue_amenagement_decoration.html','Catalogue · Aménage
  ('07','Entrées &amp; coins déco',[[(d(9),'Coin déco sous l’escalier'),(d(10),'Entrée noir et laiton'),(d(5),'Fauteuils à motifs africains')]])])
 build('36','page36_catalogue_amenagement_afro.html','Catalogue · Aménagement &amp; décoration','Salons <em>afro-contemporains</em>',[
  ('08','Motifs, matières &amp; caractère',[[(d(4),'Salon blanc et art graphique'),(d(7),'Salon noir et blanc'),(d(8),'Salon jaune et motifs')],[(d(11),'Double hauteur et paniers muraux'),(d(12),'Salon beige et noir'),(d(13),'Salon ouvert sur la salle à manger')]])])
-build('37','page37_catalogue_amenagement_bureaux.html','Catalogue · Aménagement &amp; décoration','Bureaux <em>&amp; espaces pro</em>',[
- ('09','Bureaux de direction',[[(c(1),'Bureau et coin salon'),(c(10),'Bureau de direction'),(c(3),'Studio d’enregistrement')]]),
- ('10','Bureaux &amp; rangements sur mesure',[[(c(12),'Bureau en noyer'),(o(9),'Coin bureau intégré'),(o(11),'Bibliothèque et placards')]])])
+h=lambda i:f'ch09_{i:02d}.jpg'
+build('37','page37_catalogue_amenagement_chambres.html','Catalogue · Aménagement &amp; décoration','Chambres <em>&amp; suites parentales</em>',[
+ ('09','Chambres parentales',[[(h(1),'Chambre noir et moutarde'),(h(2),'Suite bleu nuit et terracotta'),(h(3),'Chambre aux masques africains')],[(h(5),'Chambre bois et lumière douce'),(h(6),'Chambre chocolat et crème'),(h(7),'Chambre terracotta et miroir')]])])
+build('38','page38_catalogue_amenagement_chambres_amis.html','Catalogue · Aménagement &amp; décoration','Chambres <em>d’amis &amp; d’enfants</em>',[
+ ('10','Chambres doubles &amp; d’invités',[[(h(8),'Lits jumeaux bois et brun'),(h(9),'Lits jumeaux et paniers muraux'),(h(10),'Chambre bohème et moutarde')],[(h(11),'Chambre naturelle et macramé'),(h(12),'Chambre mur de pierre'),(h(4),'Chambre graphique et laiton')]])])
+build('39','page39_catalogue_amenagement_bureaux.html','Catalogue · Aménagement &amp; décoration','Bureaux <em>&amp; espaces pro</em>',[
+ ('11','Bureaux de direction',[[(c(1),'Bureau et coin salon'),(c(10),'Bureau de direction'),(c(3),'Studio d’enregistrement')]]),
+ ('12','Bureaux &amp; rangements sur mesure',[[(c(12),'Bureau en noyer'),(o(9),'Coin bureau intégré'),(o(11),'Bibliothèque et placards')]])])

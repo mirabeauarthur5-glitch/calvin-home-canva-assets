@@ -143,3 +143,10 @@
 - Photos web (souvent générées par IA) : am09_XX, dc09_XX + 4 du zip (cat09_01, 03, 09, 11). Écartées : « AI Remodel » (filigrane), 3 chambres signées d'un studio. Noms de marques sur des livres floutés (dc09_10). À remplacer par ses vraies réalisations avant impression.
 - PDF : valide/Amenagement_pages32-37.pdf. Script : build_catalogue_amenagement.py.
 - Prochaine rubrique : 10 Réalisations et références (p38).
+
+## Pages 37-39 · Chambres + Bureaux déplacés — VALIDÉES le 09/12/2026
+- Retour sur Aménagement à la demande du client (« que le client ne quitte jamais ») : 12 chambres ajoutées (ch09_XX).
+- p37 Chambres & suites parentales, p38 Chambres d'amis & d'enfants ; Bureaux déplacés de p37 à p39 (contenu inchangé, sections 11-12).
+- Livre de marque flouté (ch09_02), bandes de capture coupées (ch09_03), icônes d'appli coupées (ch09_08).
+- PDF complet du catalogue : valide/Amenagement_pages32-39.pdf (remplace Amenagement_pages32-37.pdf).
+- Prochaine rubrique : 10 Réalisations et références (p40).
